@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+<title>Typhoon Preparedness Guides</title>
+
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family:
+        Arial,
+        sans-serif;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background: #0d1117;
+
+    color: #e6edf3;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background:
+        rgba(17, 24, 32, 0.95);
+
+    border-bottom:
+        1px solid #26313c;
+
+    backdrop-filter: blur(10px);
+
+    padding:
+        18px 30px;
+}
+
+
+nav {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+nav h2 {
+
+    font-family:
+        "Times New Roman",
+        Times,
+        serif;
+
+    color: #38bdf8;
+
+    font-size: 1.25rem;
+}
+
+
+nav ul {
+
+    list-style: none;
+
+    display: flex;
+
+    gap: 25px;
+}
+
+
+nav a {
+
+    color: #e6edf3;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+
+    color: #38bdf8;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.guides-hero {
+
+    position: relative;
+
+    min-height: 55vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding:
+        80px 20px;
+
+    overflow: hidden;
+
+    background:
+
+        linear-gradient(
+            rgba(13, 17, 23, 0.78),
+            rgba(13, 17, 23, 0.88)
+        ),
+
+        url("mainpage-background.webp");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+
+/* HERO CONTENT */
+
+.guides-hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 850px;
+}
+
+
+.guides-hero h1 {
+
+    font-family:
+        "Times New Roman",
+        Times,
+        serif;
+
+    font-size:
+        clamp(
+            2.3rem,
+            5vw,
+            4.5rem
+        );
+
+    font-weight: 600;
+
+    line-height: 1.1;
+
+    color: white;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 3px 20px
+        rgba(0, 0, 0, 0.9);
+}
+
+
+.guides-hero h1 span {
+
+    color: #38bdf8;
+}
+
+
+.guides-hero p {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    color: #c9d1d9;
+
+    font-size:
+        clamp(
+            1rem,
+            2vw,
+            1.2rem
+        );
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   QUICK NAVIGATION
+========================= */
+
+.guide-nav {
+
+    background: #111820;
+
+    border-bottom:
+        1px solid #26313c;
+
+    padding:
+        25px 20px;
+}
+
+
+.guide-nav-container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+
+.guide-nav a {
+
+    color: #c9d1d9;
+
+    text-decoration: none;
+
+    border:
+        1px solid #26313c;
+
+    border-radius: 6px;
+
+    padding:
+        9px 15px;
+
+    font-size: 0.9rem;
+
+    transition: 0.3s;
+}
+
+
+.guide-nav a:hover {
+
+    color: #38bdf8;
+
+    border-color: #38bdf8;
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.guides-container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding:
+        70px 20px;
+}
+
+
+/* =========================
+   GUIDE SECTION
+========================= */
+
+.guide-section {
+
+    position: relative;
+
+    background: #111820;
+
+    border:
+        1px solid #26313c;
+
+    border-radius: 12px;
+
+    padding:
+        40px;
+
+    margin-bottom: 30px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+
+.guide-section:hover {
+
+    border-color: #38bdf8;
+
+    box-shadow:
+        0 8px 30px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+/* SECTION HEADING */
+
+.guide-section h2 {
+
+    color: #38bdf8;
+
+    font-family:
+        "Times New Roman",
+        Times,
+        serif;
+
+    font-size:
+        clamp(
+            1.7rem,
+            3vw,
+            2.4rem
+        );
+
+    margin-bottom: 18px;
+}
+
+
+.guide-section > p {
+
+    color: #c9d1d9;
+
+    margin-bottom: 20px;
+
+    max-width: 850px;
+}
+
+
+/* =========================
+   GUIDE LIST
+========================= */
+
+.guide-list {
+
+    list-style: none;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+
+.guide-list li {
+
+    background: #161d26;
+
+    border:
+        1px solid #26313c;
+
+    border-radius: 8px;
+
+    padding:
+        16px 18px;
+
+    color: #c9d1d9;
+
+    transition: 0.3s;
+}
+
+
+.guide-list li:hover {
+
+    border-color: #38bdf8;
+
+    transform:
+        translateY(-3px);
+}
+
+
+.guide-list li strong {
+
+    display: block;
+
+    color: white;
+
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   BEFORE / DURING / AFTER
+========================= */
+
+.phase-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-top: 25px;
+}
+
+
+.phase-card {
+
+    background: #161d26;
+
+    border:
+        1px solid #26313c;
+
+    border-radius: 10px;
+
+    padding: 25px 20px;
+
+    transition: 0.3s;
+}
+
+
+.phase-card:hover {
+
+    transform:
+        translateY(-5px);
+
+    border-color: #38bdf8;
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 0, 0, 0.3);
+}
+
+
+.phase-card h3 {
+
+    color: #38bdf8;
+
+    margin-bottom: 12px;
+
+    font-size: 1.25rem;
+}
+
+
+.phase-card ul {
+
+    padding-left: 20px;
+
+    color: #aeb8c2;
+}
+
+
+.phase-card li {
+
+    margin-bottom: 8px;
+}
+
+
+/* =========================
+   WARNING BOX
+========================= */
+
+.warning-box {
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-left:
+        4px solid #38bdf8;
+
+    background:
+        rgba(56, 189, 248, 0.08);
+
+    border-radius: 6px;
+}
+
+
+.warning-box strong {
+
+    color: #38bdf8;
+}
+
+
+.warning-box p {
+
+    color: #c9d1d9;
+
+    margin-top: 5px;
+}
+
+
+/* =========================
+   EMERGENCY CONTACTS
+========================= */
+
+.contact-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+
+.contact-card {
+
+    background: #161d26;
+
+    border:
+        1px solid #26313c;
+
+    border-radius: 8px;
+
+    padding: 20px;
+}
+
+
+.contact-card h3 {
+
+    color: #38bdf8;
+
+    margin-bottom: 8px;
+}
+
+
+.contact-card p {
+
+    color: #c9d1d9;
+}
+
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-home {
+
+    text-align: center;
+
+    padding:
+        20px 20px 70px;
+}
+
+
+.back-home a {
+
+    display: inline-block;
+
+    background: #0284c7;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding:
+        13px 25px;
+
+    border-radius: 7px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 5px 18px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+.back-home a:hover {
+
+    background: #38bdf8;
+
+    color: #071018;
+
+    transform:
+        translateY(-3px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    padding: 20px;
+
+    background: #080b0f;
+
+    color: #7d8995;
+
+    text-align: center;
+
+    border-top:
+        1px solid #26313c;
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media
+(min-width: 600px)
+and
+(max-width: 1000px) {
+
+    header {
+
+        padding:
+            15px 20px;
+    }
+
+
+    nav h2 {
+
+        font-size: 1.1rem;
+    }
+
+
+    nav ul {
+
+        gap: 15px;
+    }
+
+
+    .guides-hero {
+
+        min-height: 50vh;
+
+        padding:
+            70px 25px;
+    }
+
+
+    .guides-container {
+
+        padding:
+            55px 20px;
+    }
+
+
+    .guide-section {
+
+        padding: 30px;
+    }
+
+
+    .phase-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 599px) {
+
+    header {
+
+        padding:
+            15px;
+    }
+
+
+    nav {
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    nav ul {
+
+        gap: 12px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    nav a {
+
+        font-size: 0.9rem;
+    }
+
+
+    .guides-hero {
+
+        min-height: 55vh;
+
+        padding:
+            60px 20px;
+    }
+
+
+    .guides-hero h1 {
+
+        font-size: 2.4rem;
+    }
+
+
+    .guides-hero p {
+
+        font-size: 1rem;
+    }
+
+
+    .guide-nav {
+
+        padding:
+            20px 15px;
+    }
+
+
+    .guide-nav-container {
+
+        gap: 8px;
+    }
+
+
+    .guide-nav a {
+
+        font-size: 0.8rem;
+
+        padding:
+            8px 11px;
+    }
+
+
+    .guides-container {
+
+        padding:
+            40px 15px;
+    }
+
+
+    .guide-section {
+
+        padding: 25px 20px;
+
+        margin-bottom: 20px;
+    }
+
+
+    .guide-list {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .phase-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .contact-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .guide-section h2 {
+
+        font-size: 1.8rem;
+    }
+
+
+    .back-home {
+
+        padding-bottom: 50px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <nav>
+
+        <h2>
+            Prepared Community, Safer Future
+        </h2>
+
+        <ul>
+
+            <li>
+                <a href="index.html">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="checklist.html">
+                    Checklist
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="guides-hero">
+
+    <div class="guides-hero-content">
+
+        <h1>
+            Typhoon
+            <span>Preparedness Guides</span>
+        </h1>
+
+        <p>
+            Learn what to do before, during, and after
+            a typhoon to help protect yourself,
+            your family, and your community.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     QUICK NAVIGATION
+========================= -->
+
+<nav class="guide-nav">
+
+    <div class="guide-nav-container">
+
+        <a href="#before">
+            Before a Typhoon
+        </a>
+
+        <a href="#during">
+            During a Typhoon
+        </a>
+
+        <a href="#after">
+            After a Typhoon
+        </a>
+
+        <a href="#supplies">
+            Emergency Supplies
+        </a>
+
+        <a href="#evacuation">
+            Warnings & Evacuation
+        </a>
+
+        <a href="#contacts">
+            Emergency Contacts
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================
+     MAIN CONTENT
+========================= -->
+
+<main class="guides-container">
+
+
+    <!-- =========================
+         BEFORE A TYPHOON
+    ========================= -->
+
+    <section
+        class="guide-section"
+        id="before">
+
+        <h2>
+            🌪️ Before a Typhoon
+        </h2>
+
+        <p>
+            Preparing before a typhoon arrives gives
+            you more time to protect your home,
+            prepare supplies, and make decisions
+            calmly.
+        </p>
+
+
+        <ul class="guide-list">
+
+            <li>
+
+                <strong>
+                    Monitor weather updates
+                </strong>
+
+                Follow official weather forecasts
+                and warnings from reliable authorities.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Secure your home
+                </strong>
+
+                Bring loose objects indoors and
+                check doors, windows, and other
+                vulnerable areas.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Prepare emergency supplies
+                </strong>
+
+                Make sure your emergency kit has
+                enough essential supplies for your
+                household.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Charge important devices
+                </strong>
+
+                Fully charge phones, power banks,
+                flashlights, and other necessary
+                devices.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Know your evacuation route
+                </strong>
+
+                Learn where the nearest evacuation
+                center is and know how to get there.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Communicate with your family
+                </strong>
+
+                Make sure everyone knows the emergency
+                plan and how to contact one another.
+
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- =========================
+         DURING A TYPHOON
+    ========================= -->
+
+    <section
+        class="guide-section"
+        id="during">
+
+        <h2>
+            🏠 During a Typhoon
+        </h2>
+
+        <p>
+            When a typhoon is affecting your area,
+            stay informed and follow safety
+            instructions from local authorities.
+        </p>
+
+
+        <div class="phase-grid">
+
+
+            <div class="phase-card">
+
+                <h3>
+                    🏠 Stay Indoors
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Stay inside a safe building.
+                    </li>
+
+                    <li>
+                        Stay away from windows.
+                    </li>
+
+                    <li>
+                        Keep emergency supplies nearby.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="phase-card">
+
+                <h3>
+                    📢 Stay Informed
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Monitor official announcements.
+                    </li>
+
+                    <li>
+                        Listen for evacuation instructions.
+                    </li>
+
+                    <li>
+                        Keep your phone available.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="phase-card">
+
+                <h3>
+                    🌊 Avoid Floodwater
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Do not walk or travel through
+                        floodwater.
+                    </li>
+
+                    <li>
+                        Avoid areas with strong currents.
+                    </li>
+
+                    <li>
+                        Stay away from damaged electrical
+                        equipment.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="warning-box">
+
+            <strong>
+                Important:
+            </strong>
+
+            <p>
+                If authorities issue an evacuation
+                order, follow their instructions and
+                move to the designated safe location.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         AFTER A TYPHOON
+    ========================= -->
+
+    <section
+        class="guide-section"
+        id="after">
+
+        <h2>
+            🌤️ After a Typhoon
+        </h2>
+
+        <p>
+            Even after the weather improves, hazards
+            may still be present. Continue to follow
+            official safety instructions.
+        </p>
+
+
+        <ul class="guide-list">
+
+            <li>
+
+                <strong>
+                    Wait for official announcements
+                </strong>
+
+                Do not assume that it is safe to
+                return outside immediately.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Avoid damaged areas
+                </strong>
+
+                Stay away from damaged buildings,
+                unstable structures, and other
+                dangerous areas.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Stay away from power lines
+                </strong>
+
+                Never approach fallen or damaged
+                electrical lines.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Continue monitoring updates
+                </strong>
+
+                Keep checking official weather,
+                safety, and evacuation information.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Check on family members
+                </strong>
+
+                Once it is safe, communicate with
+                family members and neighbors.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    Report dangerous situations
+                </strong>
+
+                Inform the appropriate authorities
+                about hazards when possible.
+
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- =========================
+         EMERGENCY SUPPLIES
+    ========================= -->
+
+    <section
+        class="guide-section"
+        id="supplies">
+
+        <h2>
+            🎒 Emergency Supplies
+        </h2>
+
+        <p>
+            Prepare important supplies ahead of time
+            and keep them somewhere that is easy to
+            access.
+        </p>
+
+
+        <ul class="guide-list">
+
+            <li>
+
+                <strong>
+                    💧 Water
+                </strong>
+
+                Keep drinking water available for
+                your household.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    🍱 Ready-to-eat food
+                </strong>
+
+                Prepare food that can be stored
+                safely and eaten when needed.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    🔦 Flashlight
+                </strong>
+
+                Keep a flashlight and extra batteries
+                available.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    🩹 First-aid supplies
+                </strong>
+
+                Keep basic first-aid materials
+                available.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    💊 Necessary medicines
+                </strong>
+
+                Keep any necessary medicines that
+                your household normally needs.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    🔋 Power bank
+                </strong>
+
+                Keep phones and other important
+                devices powered when possible.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    📄 Important documents
+                </strong>
+
+                Store important documents safely
+                and keep copies where appropriate.
+
+            </li>
+
+
+            <li>
+
+                <strong>
+                    📢 Whistle
+                </strong>
+
+                Keep basic emergency signaling
+                equipment available.
+
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- =========================
+         WARNINGS & EVACUATION
+    ========================= -->
+
+    <section
+        class="guide-section"
+        id="evacuation">
+
+        <h2>
+            📢 Warnings & Evacuation
+        </h2>
+
+        <p>
+            Pay attention to official warnings and
+            instructions from local authorities.
+        </p>
+
+
+        <div class="phase-grid">
+
+
+            <div class="phase-card">
+
+                <h3>
+                    📱 Monitor
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Follow official weather updates.
+                    </li>
+
+                    <li>
+                        Keep emergency alerts available.
+                    </li>
+
+                    <li>
+                        Share important information
+                        responsibly.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="phase-card">
+
+                <h3>
+                    🏃 Evacuate
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Follow official evacuation orders.
+                    </li>
+
+                    <li>
+                        Bring essential emergency supplies.
+                    </li>
+
+                    <li>
+                        Use designated evacuation routes.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="phase-card">
+
+                <h3>
+                    🏢 Evacuation Center
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Know the nearest evacuation center.
+                    </li>
+
+                    <li>
+                        Follow the center's rules.
+                    </li>
+
+                    <li>
+                        Keep important belongings secure.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         EMERGENCY CONTACTS
+    ========================= -->
+
+    <section
+        class="guide-section"
+        id="contacts">
+
+        <h2>
+            📞 Emergency Contacts
+        </h2>
+
+        <p>
+            Keep important emergency numbers saved
+            on your phone and written somewhere
+            accessible.
+        </p>
+
+
+        <div class="contact-grid">
+
+
+            <div class="contact-card">
+
+                <h3>
+                    🚨 National Emergency
+                </h3>
+
+                <p>
+                    911
+                </p>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <h3>
+                    🏠 Local Authorities
+                </h3>
+
+                <p>
+                    Keep your barangay or local
+                    government emergency contact
+                    information available.
+                </p>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <h3>
+                    🏥 Medical Assistance
+                </h3>
+
+                <p>
+                    Know the contact information
+                    of your nearest hospital or
+                    medical facility.
+                </p>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <h3>
+                    👨‍👩‍👧 Family Contacts
+                </h3>
+
+                <p>
+                    Keep trusted family members'
+                    contact information available
+                    in case communication is needed.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<!-- =========================
+     BACK TO HOME
+========================= -->
+
+<div class="back-home">
+
+    <a href="index.html">
+        ← Back to Home
+    </a>
+
+</div>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        © 2026 Prepared Community, Safer Future.
+        All rights reserved.
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>

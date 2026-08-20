@@ -1,0 +1,2509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Prepared Community, Safer Futures - A disaster preparedness website focused on typhoon safety.">
+
+    <title>Prepared Community, Safer Futures</title>
+
+    <style>
+
+        /* =========================
+           GLOBAL
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            background: #0d1117;
+            color: #e6edf3;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            background: rgba(17, 24, 32, 0.96);
+            border-bottom: 1px solid #26313c;
+
+            padding: 16px 30px;
+
+            backdrop-filter: blur(10px);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            gap: 20px;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        nav ul {
+            list-style: none;
+
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #e6edf3;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            color: #38bdf8;
+        }
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    position: relative;
+
+    width: 100%;
+
+    min-height: calc(100vh - 75px);
+
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    /* MAIN BACKGROUND IMAGE */
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.72),
+            rgba(0, 0, 0, 0.40),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("mainpage-backgroundimage.webp");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: min(650px, 50%);
+
+    margin-left: clamp(
+        35px,
+        8vw,
+        120px
+    );
+
+    padding: 40px 0;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.hero h1 {
+
+    font-family:
+        "Times New Roman",
+        Times,
+        serif;
+
+    font-size:
+        clamp(
+            2.2rem,
+            4.5vw,
+            3.8rem
+        );
+
+    font-weight: 600;
+
+    line-height: 1.12;
+
+    letter-spacing: 0.5px;
+
+    color: white;
+
+    margin-bottom: 20px;
+
+    text-align: left;
+
+    text-shadow:
+        0 3px 18px
+        rgba(0, 0, 0, 0.9);
+}
+
+
+/* BLUE PART OF TITLE */
+
+.hero h1 span {
+
+    color: #38bdf8;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.hero p {
+
+    max-width: 600px;
+
+    margin-bottom: 30px;
+
+    font-size:
+        clamp(
+            1rem,
+            1.8vw,
+            1.2rem
+        );
+
+    line-height: 1.6;
+
+    color: #e6edf3;
+
+    text-align: left;
+
+    text-shadow:
+        0 2px 10px
+        rgba(0, 0, 0, 0.85);
+}
+
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 16px;
+
+    flex-wrap: wrap;
+
+    margin-top: 10px;
+}
+
+
+/* MAIN BUTTON */
+
+.hero-buttons .btn {
+
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border-radius: 7px;
+
+    background: #0284c7;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    border: 2px solid #0284c7;
+
+    transition: 0.3s ease;
+
+    box-shadow:
+        0 5px 18px
+        rgba(0, 0, 0, 0.3);
+}
+
+
+.hero-buttons .btn:hover {
+
+    background: #38bdf8;
+
+    border-color: #38bdf8;
+
+    color: #071018;
+
+    transform:
+        translateY(-3px);
+}
+
+
+/* CHECKLIST BUTTON */
+
+.hero-buttons .btn-outline {
+
+    background:
+        rgba(13, 17, 23, 0.65);
+
+    border-color: #38bdf8;
+
+    color: white;
+
+    backdrop-filter: blur(5px);
+}
+
+
+.hero-buttons .btn-outline:hover {
+
+    background: #38bdf8;
+
+    color: #071018;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media
+(min-width: 600px)
+and
+(max-width: 1000px) {
+
+    .hero {
+
+        min-height: calc(100vh - 75px);
+
+        background-position: center;
+    }
+
+
+    .hero-content {
+
+        width: 55%;
+
+        margin-left: 6%;
+    }
+
+
+    .hero h1 {
+
+        font-size: 3rem;
+    }
+
+
+    .hero p {
+
+        font-size: 1.05rem;
+
+        max-width: 500px;
+    }
+
+
+    .hero-buttons {
+
+        gap: 12px;
+    }
+
+
+    .hero-buttons .btn {
+
+        padding:
+            12px 21px;
+
+        font-size: 0.95rem;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 599px) {
+
+    .hero {
+
+        min-height: calc(100vh - 60px);
+
+        background-position:
+            center center;
+    }
+
+
+    .hero-content {
+
+        width: 85%;
+
+        margin-left: 7.5%;
+
+        padding: 30px 0;
+    }
+
+
+    .hero h1 {
+
+        font-size: 2.3rem;
+
+        line-height: 1.15;
+    }
+
+
+    .hero p {
+
+        font-size: 1rem;
+
+        max-width: 100%;
+    }
+
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        width: 100%;
+    }
+
+
+    .hero-buttons .btn {
+
+        width: 100%;
+
+        text-align: center;
+
+        padding:
+            12px 20px;
+    }
+}
+
+        /* =========================
+           BUTTONS
+        ========================= */
+
+        .btn {
+            display: inline-block;
+
+            background: #0284c7;
+
+            color: white;
+
+            padding: 14px 28px;
+
+            border-radius: 7px;
+
+            border: 2px solid #0284c7;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover,
+        .btn:focus {
+            background: #38bdf8;
+
+            border-color: #38bdf8;
+
+            color: #0d1117;
+
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+
+            border: 2px solid #38bdf8;
+
+            color: #38bdf8;
+        }
+
+        .btn-outline:hover {
+            background: #38bdf8;
+
+            color: #0d1117;
+        }
+
+        /* =========================
+           SECTION GENERAL
+        ========================= */
+
+        .section {
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-family: "Times New Roman", Times, serif;
+
+            font-size: 2.5rem;
+
+            color: #38bdf8;
+
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            max-width: 700px;
+
+            margin: auto;
+
+            color: #aeb8c2;
+        }
+
+        /* =========================
+           QUICK STATS
+        ========================= */
+
+        .stats {
+            background: #111820;
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 20px;
+
+            max-width: 1100px;
+
+            margin: auto;
+        }
+
+        .stat {
+            text-align: center;
+
+            padding: 30px 20px;
+
+            border: 1px solid #26313c;
+
+            border-radius: 12px;
+
+            background: #161d26;
+        }
+
+        .stat-icon {
+            font-size: 2.2rem;
+
+            margin-bottom: 10px;
+        }
+
+        .stat h3 {
+            color: #38bdf8;
+
+            margin-bottom: 5px;
+        }
+
+        .stat p {
+            color: #aeb8c2;
+        }
+
+        /* =========================
+           DISASTER GUIDES
+        ========================= */
+
+        .guides {
+            background: #0d1117;
+        }
+
+        .cards {
+            max-width: 1200px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 25px;
+        }
+
+        .card {
+            background: #161d26;
+
+            border: 1px solid #26313c;
+
+            border-radius: 12px;
+
+            padding: 30px 22px;
+
+            text-align: center;
+
+            transition: 0.3s;
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+
+            border-color: #38bdf8;
+
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+
+            margin-bottom: 12px;
+
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: #aeb8c2;
+
+            margin-bottom: 20px;
+
+            flex-grow: 1;
+        }
+
+        .card .btn {
+            padding: 10px 20px;
+
+            font-size: 0.9rem;
+        }
+
+        /* =========================
+           PREPAREDNESS STEPS
+        ========================= */
+
+        .steps {
+            background: #111820;
+        }
+
+        .step-container {
+            max-width: 1000px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 20px;
+        }
+
+        .step {
+            position: relative;
+
+            background: #161d26;
+
+            border: 1px solid #26313c;
+
+            border-radius: 12px;
+
+            padding: 30px 20px;
+
+            text-align: center;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            margin: 0 auto 15px;
+
+            border-radius: 50%;
+
+            background: #0284c7;
+
+            color: white;
+
+            font-size: 1.3rem;
+
+            font-weight: bold;
+        }
+
+        .step h3 {
+            color: #38bdf8;
+
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #aeb8c2;
+
+            font-size: 0.95rem;
+        }
+
+        /* =========================
+           CHECKLIST
+        ========================= */
+
+        .checklist-section {
+            background: #0d1117;
+        }
+
+        .checklist-container {
+            max-width: 800px;
+
+            margin: auto;
+
+            background: #161d26;
+
+            border: 1px solid #26313c;
+
+            border-radius: 15px;
+
+            padding: 35px;
+        }
+
+        .checklist-container h3 {
+            color: #38bdf8;
+
+            font-size: 1.5rem;
+
+            margin-bottom: 10px;
+        }
+
+        .checklist-container > p {
+            color: #aeb8c2;
+
+            margin-bottom: 25px;
+        }
+
+        .check-item {
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            padding: 14px;
+
+            border-bottom: 1px solid #26313c;
+
+            cursor: pointer;
+        }
+
+        .check-item:last-child {
+            border-bottom: none;
+        }
+
+        .check-item input {
+            width: 20px;
+            height: 20px;
+
+            accent-color: #0284c7;
+
+            cursor: pointer;
+        }
+
+        .check-item label {
+            color: #e6edf3;
+
+            cursor: pointer;
+        }
+
+        .progress-container {
+            margin-top: 25px;
+        }
+
+        .progress-text {
+            display: flex;
+
+            justify-content: space-between;
+
+            margin-bottom: 8px;
+
+            color: #aeb8c2;
+        }
+
+        .progress-bar {
+            height: 10px;
+
+            background: #26313c;
+
+            border-radius: 10px;
+
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+
+            width: 0%;
+
+            background: #38bdf8;
+
+            transition: width 0.3s;
+        }
+
+        /* =========================
+           EMERGENCY CONTACTS
+        ========================= */
+
+        .contacts {
+            background: #111820;
+        }
+
+        .contact-grid {
+            max-width: 1000px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 20px;
+        }
+
+        .contact-card {
+            background: #161d26;
+
+            border: 1px solid #26313c;
+
+            border-radius: 12px;
+
+            padding: 25px;
+
+            text-align: center;
+
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            border-color: #38bdf8;
+
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+
+            margin-bottom: 10px;
+        }
+
+        .contact-card h3 {
+            color: #38bdf8;
+
+            margin-bottom: 8px;
+        }
+
+        .contact-card p {
+            color: #aeb8c2;
+        }
+
+        .contact-number {
+            display: block;
+
+            margin-top: 10px;
+
+            color: white;
+
+            font-size: 1.3rem;
+
+            font-weight: bold;
+        }
+
+        /* =========================
+           STAY INFORMED
+        ========================= */
+
+        .informed {
+            background: #0d1117;
+        }
+
+        .info-box {
+            max-width: 900px;
+
+            margin: auto;
+
+            background: #161d26;
+
+            border: 1px solid #26313c;
+
+            border-radius: 15px;
+
+            padding: 35px;
+
+            text-align: center;
+        }
+
+        .info-box h3 {
+            color: #38bdf8;
+
+            font-size: 1.6rem;
+
+            margin-bottom: 15px;
+        }
+
+        .info-box p {
+            color: #aeb8c2;
+
+            margin-bottom: 25px;
+        }
+
+        .info-links {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+        }
+
+        .info-links a {
+            display: inline-block;
+
+            padding: 12px 20px;
+
+            background: #111820;
+
+            border: 1px solid #26313c;
+
+            border-radius: 7px;
+
+            color: #38bdf8;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .info-links a:hover {
+            background: #0284c7;
+
+            color: white;
+
+            border-color: #0284c7;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            padding: 35px 20px;
+
+            background: #080b0f;
+
+            color: #7d8995;
+
+            text-align: center;
+
+            border-top: 1px solid #26313c;
+        }
+
+        footer h3 {
+            color: #38bdf8;
+
+            font-family: "Times New Roman", Times, serif;
+
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            margin-bottom: 5px;
+        }
+
+        /* =========================
+           MODALS
+        ========================= */
+
+        .modal {
+            display: none;
+
+            position: fixed;
+
+            inset: 0;
+
+            background: rgba(0, 0, 0, 0.8);
+
+            z-index: 2000;
+
+            justify-content: center;
+
+            align-items: center;
+
+            padding: 20px;
+        }
+
+        .modal.show {
+            display: flex;
+        }
+
+        .modal-content {
+            position: relative;
+
+            background: #111820;
+
+            border: 1px solid #38bdf8;
+
+            border-radius: 15px;
+
+            padding: 35px;
+
+            max-width: 700px;
+
+            width: 100%;
+
+            max-height: 85vh;
+
+            overflow-y: auto;
+
+            box-shadow:
+                0 15px 50px rgba(0, 0, 0, 0.6);
+
+            animation: modalOpen 0.25s ease;
+        }
+
+        @keyframes modalOpen {
+
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .modal-content h2 {
+            color: #38bdf8;
+
+            font-family: "Times New Roman", Times, serif;
+
+            font-size: 2rem;
+
+            text-align: center;
+
+            margin-bottom: 20px;
+        }
+
+        .modal-content p {
+            color: #c9d1d9;
+
+            margin-bottom: 15px;
+        }
+
+        .modal-content ul {
+            color: #c9d1d9;
+
+            padding-left: 25px;
+
+            margin-bottom: 15px;
+        }
+
+        .modal-content li {
+            margin-bottom: 8px;
+        }
+
+        .close {
+            position: absolute;
+
+            top: 10px;
+            right: 18px;
+
+            width: 40px;
+            height: 40px;
+
+            border: none;
+
+            background: transparent;
+
+            color: #e6edf3;
+
+            font-size: 30px;
+
+            cursor: pointer;
+
+            border-radius: 50%;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #38bdf8;
+
+            background: #1b2633;
+        }
+
+        /* =========================
+           BACK TO TOP
+        ========================= */
+
+        .back-to-top {
+            position: fixed;
+
+            right: 20px;
+            bottom: 20px;
+
+            width: 45px;
+            height: 45px;
+
+            border: none;
+
+            border-radius: 50%;
+
+            background: #0284c7;
+
+            color: white;
+
+            font-size: 1.2rem;
+
+            cursor: pointer;
+
+            opacity: 0;
+
+            pointer-events: none;
+
+            transition: 0.3s;
+
+            z-index: 900;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+
+            pointer-events: auto;
+        }
+
+        .back-to-top:hover {
+            background: #38bdf8;
+
+            color: #0d1117;
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 1000px) {
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .step-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                padding: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                gap: 15px;
+
+                flex-wrap: wrap;
+
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: 650px;
+            }
+
+            .hero h1 {
+                font-size: 2.7rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .step-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 60px 15px;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .checklist-container,
+            .info-box {
+                padding: 25px 20px;
+            }
+
+            .modal-content {
+                padding: 30px 22px;
+            }
+
+        }
+
+        @media (max-width: 450px) {
+
+            .logo {
+                font-size: 1.2rem;
+            }
+
+            nav ul {
+                font-size: 0.9rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+        }
+        
+
+/* =========================
+WHY BE PREPARED
+========================= */
+
+.why-prepared {
+position: relative;
+
+padding: 100px 20px 90px;
+
+overflow: hidden;
+
+background: #111820;
+}
+
+
+/* =========================
+INDEX FINGER BACKGROUND
+========================= */
+
+.why-logo {
+position: absolute;
+
+width: clamp(280px, 45vw, 550px);
+
+right: -30px;
+top: 50%;
+
+transform: translateY(-50%);
+
+opacity: 0.10;
+
+z-index: 0;
+
+pointer-events: none;
+
+filter:
+drop-shadow(
+0 0 25px
+rgba(56, 189, 248, 0.35)
+);
+}
+
+
+/* =========================
+WHY CONTENT
+========================= */
+
+.why-content {
+position: relative;
+
+z-index: 2;
+
+max-width: 1100px;
+
+margin: auto;
+}
+
+
+/* =========================
+TITLE
+========================= */
+
+.why-content .section-title {
+text-align: center;
+
+margin-bottom: 45px;
+}
+
+.why-content .section-title h2 {
+font-family:
+"Times New Roman",
+Times,
+serif;
+
+font-size:
+clamp(2rem, 4vw, 3rem);
+
+color: #38bdf8;
+
+margin-bottom: 18px;
+}
+
+.why-content .section-title p {
+max-width: 650px;
+
+margin: auto;
+
+color: #c9d1d9;
+
+line-height: 1.7;
+}
+
+
+/* =========================
+STATS
+========================= */
+
+.why-prepared .stats {
+display: grid;
+
+grid-template-columns:
+repeat(3, 1fr);
+
+gap: 22px;
+
+max-width: 1000px;
+
+margin: auto;
+
+background: transparent;
+}
+
+
+/* =========================
+STAT CARD
+========================= */
+
+.why-prepared .stat {
+padding: 28px 22px;
+
+background:
+rgba(22, 29, 38, 0.88);
+
+border: 1px solid #26313c;
+
+border-radius: 12px;
+
+text-align: center;
+
+transition: 0.3s ease;
+
+backdrop-filter: blur(5px);
+}
+
+.why-prepared .stat:hover {
+transform: translateY(-6px);
+
+border-color: #38bdf8;
+
+box-shadow:
+0 8px 25px
+rgba(0, 0, 0, 0.35);
+}
+
+
+.why-prepared .stat-icon {
+font-size: 2.4rem;
+
+margin-bottom: 12px;
+}
+
+
+.why-prepared .stat h3 {
+color: #38bdf8;
+
+font-size: 1.3rem;
+
+margin-bottom: 8px;
+}
+
+
+.why-prepared .stat p {
+color: #aeb8c2;
+
+line-height: 1.6;
+}
+
+
+/* =========================
+TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+.why-prepared {
+padding: 85px 20px;
+}
+
+.why-prepared .stats {
+grid-template-columns:
+repeat(3, 1fr);
+
+gap: 15px;
+}
+
+.why-logo {
+right: -100px;
+
+opacity: 0.08;
+}
+}
+
+
+/* =========================
+MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+.why-prepared {
+padding: 75px 18px;
+}
+
+.why-prepared .stats {
+grid-template-columns: 1fr;
+
+gap: 15px;
+
+max-width: 500px;
+}
+
+.why-prepared .stat {
+padding: 25px 20px;
+}
+
+.why-logo {
+width: 320px;
+
+right: -100px;
+
+opacity: 0.07;
+}
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header>
+
+        <nav>
+
+            <a href="#home" class="logo">
+                Prepared Community
+            </a>
+
+            <ul>
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="guide.html">Typhoon Guides</a>
+                </li>
+
+                <li>
+                    <a href="checklist.html">Checklist</a>
+                </li>
+
+                <li>
+                    <a href="#contacts">Contacts</a>
+                </li>
+
+                <li>
+                    <a href="#informed">Stay Informed</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>
+            Prepared Community,
+            <br>
+            <span>Safer Future.</span>
+        </h1>
+
+        <p>
+            Learn how to prepare for typhoons,
+            protect your family, and respond safely
+            before, during, and after a disaster.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a
+                href="#guides"
+                class="btn">
+                Explore Guides
+            </a>
+
+            <a
+                href="checklist.html"
+                class="btn btn-outline">
+                Emergency Checklist
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+         QUICK PREPAREDNESS
+    ========================= -->
+
+    <section class="why-prepared">
+
+    <!-- Index Finger Logo -->
+    <img
+        src="index-logo.webp"
+        alt=""
+        class="why-logo"
+        aria-hidden="true">
+
+    <!-- Section Content -->
+    <div class="why-content">
+
+        <h2>Why Be Prepared?</h2>
+
+        <p>
+            Being prepared helps you and your family
+            respond safely and calmly during a typhoon.
+        </p>
+    </div>
+        <div class="stats">
+
+            <div class="stat">
+
+                <div class="stat-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Learn
+                </h3>
+
+                <p>
+                    Understand the risks and warning signs.
+                </p>
+
+            </div>
+
+            <div class="stat">
+
+                <div class="stat-icon">
+                    🎒
+                </div>
+
+                <h3>
+                    Prepare
+                </h3>
+
+                <p>
+                    Keep essential supplies ready.
+                </p>
+
+            </div>
+
+            <div class="stat">
+
+                <div class="stat-icon">
+                    🛡️
+                </div>
+
+                <h3>
+                    Protect
+                </h3>
+
+                <p>
+                    Follow safety instructions and evacuation orders.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     TYPHOON PREPAREDNESS GUIDES
+========================= -->
+
+<section class="section guides" id="guides">
+
+    <div class="section-title">
+
+        <h2>
+            Typhoon Preparedness Guides
+        </h2>
+
+        <p>
+            Learn the essential steps for preparing
+            before, during, and after a typhoon.
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+
+        <!-- KNOW THE RISKS -->
+
+        <div class="card">
+
+            <div class="card-icon">
+                🌪️
+            </div>
+
+            <h3>
+                Know the Risks
+            </h3>
+
+            <p>
+                Understand strong winds, heavy rainfall,
+                flooding, landslides, and storm surges.
+            </p>
+
+        </div>
+
+
+        <!-- EMERGENCY KIT -->
+
+        <div class="card">
+
+            <div class="card-icon">
+                🎒
+            </div>
+
+            <h3>
+                Emergency Kit
+            </h3>
+
+            <p>
+                Learn what essential supplies you should
+                prepare before a typhoon.
+            </p>
+
+        </div>
+
+
+        <!-- EMERGENCY PLAN -->
+
+        <div class="card">
+
+            <div class="card-icon">
+                🏠
+            </div>
+
+            <h3>
+                Emergency Plan
+            </h3>
+
+            <p>
+                Create a family plan, identify evacuation
+                routes, and choose a meeting place.
+            </p>
+
+        </div>
+
+
+        <!-- SAFETY -->
+
+        <div class="card">
+
+            <div class="card-icon">
+                📋
+            </div>
+
+            <h3>
+                Safety Guides
+            </h3>
+
+            <p>
+                Learn what to do before, during,
+                and after a typhoon.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- GO TO GUIDES WEBSITE -->
+
+    <div style="
+        text-align:center;
+        margin-top:40px;
+    ">
+
+        <a
+            href="guide.html"
+            class="btn">
+
+            View Full Typhoon Guides
+
+        </a>
+
+    </div>
+
+</section>
+
+    <!-- =========================
+         FOUR STEPS
+    ========================= -->
+
+    <section class="section steps">
+
+        <div class="section-title">
+
+            <h2>
+                Your 4 Steps to Preparedness
+            </h2>
+
+            <p>
+                Simple actions can help your household
+                become better prepared.
+            </p>
+
+        </div>
+
+
+        <div class="step-container">
+
+            <div class="step">
+
+                <div class="step-number">
+                    1
+                </div>
+
+                <h3>
+                    Know
+                </h3>
+
+                <p>
+                    Learn about the hazards that may affect your area.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    2
+                </div>
+
+                <h3>
+                    Prepare
+                </h3>
+
+                <p>
+                    Gather emergency supplies and important documents.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    3
+                </div>
+
+                <h3>
+                    Plan
+                </h3>
+
+                <p>
+                    Decide evacuation routes and family meeting places.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    4
+                </div>
+
+                <h3>
+                    Respond
+                </h3>
+
+                <p>
+                    Follow official instructions before, during,
+                    and after a disaster.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         EMERGENCY CONTACTS
+    ========================= -->
+
+    <section class="section contacts" id="contacts">
+
+        <div class="section-title">
+
+            <h2>
+                Emergency Contacts
+            </h2>
+
+            <p>
+                Keep important emergency numbers available.
+                Verify local numbers for your area.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    🚨
+                </div>
+
+                <h3>
+                    National Emergency
+                </h3>
+
+                <p>
+                    For urgent emergencies in the Philippines.
+                </p>
+
+                <span class="contact-number">
+                    (02) 8284-0800 (PAGASA), 
+                    or 117 (for Philippine National Police)
+                </span>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    🏛️
+                </div>
+
+                <h3>
+                    Local Government
+                </h3>
+
+                <p>
+                    Contact your local government or
+                    disaster risk reduction office.
+                </p>
+
+                <span class="contact-number">
+                    Verify Locally (NDRRMC)
+                </span>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    📱
+                </div>
+
+                <h3>
+                    Family Contacts
+                </h3>
+
+                <p>
+                    Keep family members' important
+                    phone numbers written down.
+                </p>
+
+                <span class="contact-number">
+                    Keep Updated
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         STAY INFORMED
+    ========================= -->
+
+    <section class="section informed" id="informed">
+
+        <div class="section-title">
+
+            <h2>
+                Stay Informed
+            </h2>
+
+            <p>
+                During a disaster, use trusted official sources
+                for weather warnings and emergency information.
+            </p>
+
+        </div>
+
+
+        <div class="info-box">
+
+            <h3>
+                📢 Check Official Information
+            </h3>
+
+            <p>
+                Always verify warnings, evacuation instructions,
+                and weather information through official sources.
+            </p>
+
+            <div class="info-links">
+
+                <a
+                    href="https://www.pagasa.dost.gov.ph/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    PAGASA
+
+                </a>
+
+                <a
+                    href="https://ndrrmc.gov.ph/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    NDRRMC
+
+                </a>
+
+                <a
+                    href="https://www.gov.ph/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    GOV.PH
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <h3>
+            Prepared Community, Safer Futures
+        </h3>
+
+        <p>
+            Learn. Prepare. Plan. Respond.
+        </p>
+
+        <p>
+            © 2026 Prepared Community, Safer Futures.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         BACK TO TOP
+    ========================= -->
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        onclick="scrollToTop()"
+        aria-label="Back to top">
+
+        ↑
+
+    </button>
+
+
+    <!-- =========================
+         RISK MODAL
+    ========================= -->
+
+    <div
+        id="riskModal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="riskTitle">
+
+        <div class="modal-content">
+
+            <button
+                class="close"
+                onclick="closeModal('riskModal')"
+                aria-label="Close">
+
+                ×
+
+            </button>
+
+            <h2 id="riskTitle">
+                🌪️ Know the Risks
+            </h2>
+
+            <p>
+                Typhoons can bring strong winds, heavy rainfall,
+                flooding, landslides, and storm surges.
+            </p>
+
+            <p>
+                <strong>Before a typhoon:</strong>
+            </p>
+
+            <ul>
+
+                <li>
+                    Monitor official weather updates and warnings.
+                </li>
+
+                <li>
+                    Know whether your area is prone to flooding
+                    or landslides.
+                </li>
+
+                <li>
+                    Secure loose objects around your home.
+                </li>
+
+                <li>
+                    Know the location of the nearest evacuation center.
+                </li>
+
+                <li>
+                    Follow instructions from local authorities.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         KIT MODAL
+    ========================= -->
+
+    <div
+        id="kitModal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="kitTitle">
+
+        <div class="modal-content">
+
+            <button
+                class="close"
+                onclick="closeModal('kitModal')"
+                aria-label="Close">
+
+                ×
+
+            </button>
+
+            <h2 id="kitTitle">
+                🎒 Emergency Kit
+            </h2>
+
+            <p>
+                Prepare an emergency kit before a typhoon
+                so essential supplies are available if you
+                need to stay home or evacuate.
+            </p>
+
+            <p>
+                <strong>Consider preparing:</strong>
+            </p>
+
+            <ul>
+
+                <li>Drinking water</li>
+
+                <li>Ready-to-eat food</li>
+
+                <li>Flashlight and extra batteries</li>
+
+                <li>First-aid supplies</li>
+
+                <li>Necessary medicines</li>
+
+                <li>Power bank and charging cables</li>
+
+                <li>Important documents stored safely</li>
+
+                <li>Whistle and basic emergency supplies</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         PLAN MODAL
+    ========================= -->
+
+    <div
+        id="planModal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="planTitle">
+
+        <div class="modal-content">
+
+            <button
+                class="close"
+                onclick="closeModal('planModal')"
+                aria-label="Close">
+
+                ×
+
+            </button>
+
+            <h2 id="planTitle">
+                🏠 Emergency Plan
+            </h2>
+
+            <p>
+                A family emergency plan helps everyone know
+                what to do if a typhoon affects your community.
+            </p>
+
+            <p>
+                <strong>Your plan should include:</strong>
+            </p>
+
+            <ul>
+
+                <li>
+                    Identify safe areas inside your home.
+                </li>
+
+                <li>
+                    Know your area's evacuation routes.
+                </li>
+
+                <li>
+                    Choose a family meeting place.
+                </li>
+
+                <li>
+                    Keep emergency contact numbers available.
+                </li>
+
+                <li>
+                    Know where the nearest evacuation center is.
+                </li>
+
+                <li>
+                    Decide how your family will communicate.
+                </li>
+
+                <li>
+                    Follow evacuation orders from local authorities.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         SAFETY MODAL
+    ========================= -->
+
+    <div
+        id="safetyModal"
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="safetyTitle">
+
+        <div class="modal-content">
+
+            <button
+                class="close"
+                onclick="closeModal('safetyModal')"
+                aria-label="Close">
+
+                ×
+
+            </button>
+
+            <h2 id="safetyTitle">
+                📋 Safety Guides
+            </h2>
+
+            <p>
+                Knowing what to do before, during, and after
+                a typhoon can help you respond safely.
+            </p>
+
+            <p>
+                <strong>Before the typhoon:</strong>
+            </p>
+
+            <ul>
+
+                <li>
+                    Monitor official weather updates.
+                </li>
+
+                <li>
+                    Prepare your emergency kit.
+                </li>
+
+                <li>
+                    Secure objects that could be blown away.
+                </li>
+
+                <li>
+                    Charge phones and power banks.
+                </li>
+
+                <li>
+                    Prepare for possible evacuation.
+                </li>
+
+            </ul>
+
+            <p>
+                <strong>During the typhoon:</strong>
+            </p>
+
+            <ul>
+
+                <li>
+                    Stay indoors and away from windows.
+                </li>
+
+                <li>
+                    Keep monitoring official announcements.
+                </li>
+
+                <li>
+                    Do not travel through flooded areas.
+                </li>
+
+                <li>
+                    Follow instructions from local authorities.
+                </li>
+
+            </ul>
+
+            <p>
+                <strong>After the typhoon:</strong>
+            </p>
+
+            <ul>
+
+                <li>
+                    Wait for official announcements before going outside.
+                </li>
+
+                <li>
+                    Avoid fallen power lines and damaged structures.
+                </li>
+
+                <li>
+                    Continue monitoring weather and safety updates.
+                </li>
+
+                <li>
+                    Report dangerous situations to the proper authorities.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        /* =========================
+           MODAL FUNCTIONS
+        ========================= */
+
+        function openModal(modalId) {
+
+            const modal = document.getElementById(modalId);
+
+            modal.classList.add("show");
+
+            document.body.style.overflow = "hidden";
+
+        }
+
+
+        function closeModal(modalId) {
+
+            const modal = document.getElementById(modalId);
+
+            modal.classList.remove("show");
+
+            document.body.style.overflow = "";
+
+        }
+
+
+        /* Close when clicking outside modal */
+
+        const modals = document.querySelectorAll(".modal");
+
+        modals.forEach(function (modal) {
+
+            modal.addEventListener("click", function (event) {
+
+                if (event.target === modal) {
+
+                    modal.classList.remove("show");
+
+                    document.body.style.overflow = "";
+
+                }
+
+            });
+
+        });
+
+
+        /* Close modal with ESC */
+
+        document.addEventListener("keydown", function (event) {
+
+            if (event.key === "Escape") {
+
+                modals.forEach(function (modal) {
+
+                    modal.classList.remove("show");
+
+                });
+
+                document.body.style.overflow = "";
+
+            }
+
+        });
+
+
+        /* =========================
+           CHECKLIST PROGRESS
+        ========================= */
+
+        const checklistItems =
+            document.querySelectorAll(".kit-check");
+
+        const progress =
+            document.getElementById("progress");
+
+        const progressText =
+            document.getElementById("progressText");
+
+
+        function updateProgress() {
+
+            const total = checklistItems.length;
+
+            const checked =
+                document.querySelectorAll(".kit-check:checked").length;
+
+            const percentage =
+                Math.round((checked / total) * 100);
+
+            progress.style.width = percentage + "%";
+
+            progressText.textContent =
+                percentage + "%";
+
+        }
+
+
+        checklistItems.forEach(function (item) {
+
+            item.addEventListener(
+                "change",
+                updateProgress
+            );
+
+        });
+
+
+        /* =========================
+           BACK TO TOP
+        ========================= */
+
+        const backToTop =
+            document.getElementById("backToTop");
+
+
+        window.addEventListener("scroll", function () {
+
+            if (window.scrollY > 400) {
+
+                backToTop.classList.add("show");
+
+            } else {
+
+                backToTop.classList.remove("show");
+
+            }
+
+        });
+
+
+        function scrollToTop() {
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: "smooth"
+
+            });
+
+        }
+
+
+    </script>
+
+</body>
+
+</html>

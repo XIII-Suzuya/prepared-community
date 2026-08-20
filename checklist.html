@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Emergency Checklist | Prepared Community</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0d1117;
+            color: #e6edf3;
+            min-height: 100vh;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            background: #111820;
+
+            padding: 18px 30px;
+
+            border-bottom: 1px solid #26313c;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+
+            margin: auto;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            gap: 20px;
+        }
+
+        .logo {
+            color: #38bdf8;
+
+            font-family:
+                "Times New Roman",
+                Times,
+                serif;
+
+            font-size: 1.5rem;
+
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+
+            display: flex;
+
+            gap: 25px;
+        }
+
+        nav a {
+            color: #e6edf3;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* =========================
+           PAGE HEADER
+        ========================= */
+
+        .page-header {
+            text-align: center;
+
+            padding: 80px 20px 50px;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(14, 116, 144, 0.3),
+                    #0d1117 70%
+                );
+        }
+
+        .page-header .icon {
+            font-size: 4rem;
+
+            margin-bottom: 15px;
+        }
+
+        .page-header h1 {
+            font-family:
+                "Times New Roman",
+                Times,
+                serif;
+
+            font-size:
+                clamp(2.5rem, 6vw, 4rem);
+
+            color: white;
+
+            margin-bottom: 15px;
+        }
+
+        .page-header h1 span {
+            color: #38bdf8;
+        }
+
+        .page-header p {
+            max-width: 700px;
+
+            margin: auto;
+
+            color: #aeb8c2;
+
+            font-size: 1.1rem;
+        }
+
+        /* =========================
+           CHECKLIST
+        ========================= */
+
+        .checklist-section {
+            padding: 30px 20px 80px;
+        }
+
+        .checklist-container {
+            max-width: 850px;
+
+            margin: auto;
+
+            background: #161d26;
+
+            border: 1px solid #26313c;
+
+            border-radius: 15px;
+
+            padding: 35px;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0, 0, 0, 0.3);
+        }
+
+        .checklist-container h2 {
+            color: #38bdf8;
+
+            font-family:
+                "Times New Roman",
+                Times,
+                serif;
+
+            font-size: 2rem;
+
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #aeb8c2;
+
+            margin-bottom: 30px;
+        }
+
+        /* =========================
+           CHECK ITEMS
+        ========================= */
+
+        .check-item {
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            padding: 17px;
+
+            border-bottom:
+                1px solid #26313c;
+
+            transition: 0.2s;
+        }
+
+        .check-item:last-child {
+            border-bottom: none;
+        }
+
+        .check-item:hover {
+            background: #1b2633;
+
+            border-radius: 8px;
+        }
+
+        .check-item input {
+            width: 22px;
+
+            height: 22px;
+
+            accent-color: #0284c7;
+
+            cursor: pointer;
+        }
+
+        .check-item label {
+            color: #e6edf3;
+
+            cursor: pointer;
+
+            flex: 1;
+        }
+
+        .check-item input:checked + label {
+            text-decoration: line-through;
+
+            color: #7d8995;
+        }
+
+        /* =========================
+           PROGRESS
+        ========================= */
+
+        .progress-container {
+            margin-top: 30px;
+
+            padding-top: 25px;
+
+            border-top:
+                1px solid #26313c;
+        }
+
+        .progress-info {
+            display: flex;
+
+            justify-content: space-between;
+
+            margin-bottom: 10px;
+
+            color: #aeb8c2;
+
+            font-weight: bold;
+        }
+
+        .progress-bar {
+            height: 12px;
+
+            background: #26313c;
+
+            border-radius: 20px;
+
+            overflow: hidden;
+        }
+
+        .progress {
+            width: 0%;
+
+            height: 100%;
+
+            background: #38bdf8;
+
+            transition:
+                width 0.3s ease;
+        }
+
+        /* =========================
+           BUTTONS
+        ========================= */
+
+        .button-container {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 13px 25px;
+
+            border-radius: 7px;
+
+            border: 2px solid #0284c7;
+
+            background: #0284c7;
+
+            color: white;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            text-decoration: none;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #38bdf8;
+
+            border-color: #38bdf8;
+
+            color: #0d1117;
+
+            transform: translateY(-2px);
+        }
+
+        .btn-reset {
+            background: transparent;
+
+            border-color: #555f6b;
+
+            color: #aeb8c2;
+        }
+
+        .btn-reset:hover {
+            background: #26313c;
+
+            border-color: #7d8995;
+
+            color: white;
+        }
+
+        /* =========================
+           TIP BOX
+        ========================= */
+
+        .tip-box {
+            max-width: 850px;
+
+            margin: 25px auto 0;
+
+            padding: 25px;
+
+            background: #111820;
+
+            border: 1px solid #26313c;
+
+            border-radius: 12px;
+        }
+
+        .tip-box h3 {
+            color: #38bdf8;
+
+            margin-bottom: 10px;
+        }
+
+        .tip-box p {
+            color: #aeb8c2;
+
+            line-height: 1.7;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #080b0f;
+
+            border-top: 1px solid #26313c;
+
+            text-align: center;
+
+            padding: 30px 20px;
+
+            color: #7d8995;
+        }
+
+        footer h3 {
+            color: #38bdf8;
+
+            font-family:
+                "Times New Roman",
+                Times,
+                serif;
+
+            margin-bottom: 8px;
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            header {
+                padding: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                gap: 15px;
+
+                flex-wrap: wrap;
+
+                justify-content: center;
+            }
+
+            .page-header {
+                padding:
+                    60px 20px 40px;
+            }
+
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+
+            .checklist-container {
+                padding: 25px 20px;
+            }
+
+            .check-item {
+                padding: 15px 5px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header>
+
+        <nav>
+
+            <a
+                href="index.html"
+                class="logo">
+
+                Prepared Community
+
+            </a>
+
+            <ul>
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#guides">
+                        Guides
+                    </a>
+                </li>
+
+                <li>
+                    <a href="checklist.html">
+                        Checklist
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#contacts">
+                        Contacts
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#informed">
+                        Stay Informed
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         PAGE INTRO
+    ========================= -->
+
+    <section class="page-header">
+
+        <div class="icon">
+            🎒
+        </div>
+
+        <h1>
+            Emergency
+            <span>Checklist</span>
+        </h1>
+
+        <p>
+            Use this checklist to prepare your emergency
+            kit before a typhoon or other disaster.
+            Check each item as you prepare it.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         CHECKLIST
+    ========================= -->
+
+    <section class="checklist-section">
+
+        <div class="checklist-container">
+
+            <h2>
+                🎒 My Emergency Kit
+            </h2>
+
+            <p class="description">
+                Make sure your household has the essential
+                supplies needed during an emergency.
+            </p>
+
+
+            <!-- WATER -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="water">
+
+                <label for="water">
+                    Drinking water
+                </label>
+
+            </div>
+
+
+            <!-- FOOD -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="food">
+
+                <label for="food">
+                    Ready-to-eat food
+                </label>
+
+            </div>
+
+
+            <!-- FLASHLIGHT -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="flashlight">
+
+                <label for="flashlight">
+                    Flashlight and extra batteries
+                </label>
+
+            </div>
+
+
+            <!-- FIRST AID -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="firstaid">
+
+                <label for="firstaid">
+                    First-aid supplies
+                </label>
+
+            </div>
+
+
+            <!-- MEDICINE -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="medicine">
+
+                <label for="medicine">
+                    Necessary medicines
+                </label>
+
+            </div>
+
+
+            <!-- POWER BANK -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="powerbank">
+
+                <label for="powerbank">
+                    Power bank and charging cables
+                </label>
+
+            </div>
+
+
+            <!-- DOCUMENTS -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="documents">
+
+                <label for="documents">
+                    Important documents stored safely
+                </label>
+
+            </div>
+
+
+            <!-- CLOTHING -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="clothing">
+
+                <label for="clothing">
+                    Extra clothes and basic personal items
+                </label>
+
+            </div>
+
+
+            <!-- WHISTLE -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="whistle">
+
+                <label for="whistle">
+                    Whistle and basic emergency supplies
+                </label>
+
+            </div>
+
+
+            <!-- PERSONAL NEEDS -->
+
+            <div class="check-item">
+
+                <input
+                    type="checkbox"
+                    id="personal">
+
+                <label for="personal">
+                    Personal hygiene and sanitation supplies
+                </label>
+
+            </div>
+
+
+            <!-- =========================
+                 PROGRESS
+            ========================= -->
+
+            <div class="progress-container">
+
+                <div class="progress-info">
+
+                    <span>
+                        Preparation Progress
+                    </span>
+
+                    <span id="progressText">
+                        0%
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress"
+                        id="progress">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 BUTTONS
+            ========================= -->
+
+            <div class="button-container">
+
+                <a
+                    href="index.html"
+                    class="btn">
+
+                    ← Back to Home
+
+                </a>
+
+                <button
+                    class="btn btn-reset"
+                    onclick="resetChecklist()">
+
+                    Reset Checklist
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             TIP
+        ========================= -->
+
+        <div class="tip-box">
+
+            <h3>
+                💡 Preparation Tip
+            </h3>
+
+            <p>
+                Keep your emergency supplies in a location
+                that is easy to access. Check your supplies
+                regularly and replace items that are expired,
+                damaged, or no longer usable.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <h3>
+            Prepared Community, Safer Futures
+        </h3>
+
+        <p>
+            Learn. Prepare. Plan. Respond.
+        </p>
+
+        <p>
+            © 2026 Prepared Community, Safer Futures.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        const checkboxes =
+            document.querySelectorAll(
+                'input[type="checkbox"]'
+            );
+
+        const progress =
+            document.getElementById("progress");
+
+        const progressText =
+            document.getElementById("progressText");
+
+
+        /* =========================
+           UPDATE PROGRESS
+        ========================= */
+
+        function updateProgress() {
+
+            const total =
+                checkboxes.length;
+
+            const checked =
+                document.querySelectorAll(
+                    'input[type="checkbox"]:checked'
+                ).length;
+
+            const percentage =
+                Math.round(
+                    (checked / total) * 100
+                );
+
+            progress.style.width =
+                percentage + "%";
+
+            progressText.textContent =
+                percentage + "%";
+
+        }
+
+
+        /* =========================
+           CHECKBOX EVENTS
+        ========================= */
+
+        checkboxes.forEach(function (checkbox) {
+
+            checkbox.addEventListener(
+                "change",
+                updateProgress
+            );
+
+        });
+
+
+        /* =========================
+           RESET CHECKLIST
+        ========================= */
+
+        function resetChecklist() {
+
+            checkboxes.forEach(
+                function (checkbox) {
+
+                    checkbox.checked = false;
+
+                }
+            );
+
+            updateProgress();
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
